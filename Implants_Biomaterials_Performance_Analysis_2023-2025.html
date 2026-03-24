@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biomaterials in Implantology · Global Comparative Study 2023–2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Source+Sans+3:wght@300;400;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Clinical palette */
+  --white:        #FFFFFF;
+  --off-white:    #F7FAFC;
+  --page-bg:      #F2F6FA;
+  --rule:         #DDE5EE;
+  --rule-light:   #EEF2F7;
+
+  /* Primary blues – implant/dental */
+  --navy:         #0B2D5E;
+  --blue:         #1356A0;
+  --blue-mid:     #2873C8;
+  --blue-light:   #5B9FE0;
+  --blue-pale:    #EAF2FB;
+
+  /* Teal – surgical/clinical */
+  --teal:         #00717A;
+  --teal-mid:     #009BAA;
+  --teal-light:   #4DC3CE;
+  --teal-pale:    #E4F6F8;
+
+  /* Warm clinical gray */
+  --ink:          #1A2332;
+  --ink2:         #2E3D52;
+  --gray-dk:      #4A5B70;
+  --gray-md:      #7A8FA8;
+  --gray-lt:      #B8C8D8;
+  --gray-pale:    #F0F4F8;
+
+  /* Accents */
+  --green:        #1E7A4A;
+  --green-pale:   #E6F4ED;
+  --amber:        #B06000;
+  --amber-pale:   #FDF3E3;
+  --red:          #B0242A;
+  --red-pale:     #FDEAEA;
+
+  /* Brand colors */
+  --nobel:        #003087;
+  --nobel-light:  #E5EAF4;
+  --straumann:    #005F61;
+  --straumann-light: #E0F0F0;
+  --neodent:      #D44000;
+  --neodent-light:#FBE9E3;
+  --dentsply:     #003DA5;
+  --dentsply-light:#E0E9F8;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { font-size: 15px; }
+
+body {
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── PRINT / PAGE STRUCTURE ───────────────────────────── */
+.report-wrap {
+  max-width: 1160px;
+  margin: 32px auto;
+  background: var(--white);
+  box-shadow: 0 2px 32px rgba(11,45,94,0.10);
+}
+
+/* ─── COVER PAGE ────────────────────────────────────────── */
+.cover {
+  background: var(--white);
+  border-top: 6px solid var(--blue);
+  padding: 72px 80px 60px;
+  position: relative;
+  overflow: hidden;
+}
+.cover::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 340px;
+  background: linear-gradient(160deg, var(--blue-pale) 0%, var(--teal-pale) 100%);
+  clip-path: polygon(18% 0, 100% 0, 100% 100%, 0% 100%);
+  z-index: 0;
+}
+.cover-content { position: relative; z-index: 1; max-width: 640px; }
+.cover-eyebrow {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 10px;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--blue-mid);
+  margin-bottom: 20px;
+  display: flex; align-items: center; gap: 10px;
+}
+.cover-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 28px; height: 2px;
+  background: var(--teal-mid);
+}
+.cover h1 {
+  font-family: 'Merriweather', serif;
+  font-size: clamp(28px, 3.2vw, 44px);
+  font-weight: 900;
+  line-height: 1.12;
+  color: var(--navy);
+  margin-bottom: 22px;
+}
+.cover h1 span { color: var(--blue-mid); }
+.cover-sub {
+  font-size: 15px;
+  color: var(--gray-dk);
+  line-height: 1.75;
+  max-width: 540px;
+  margin-bottom: 44px;
+  font-weight: 300;
+}
+.cover-meta {
+  display: flex; gap: 32px; flex-wrap: wrap;
+  padding-top: 32px;
+  border-top: 1px solid var(--rule);
+}
+.cover-meta-item {}
+.cover-meta-label {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gray-md);
+  margin-bottom: 3px;
+}
+.cover-meta-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink2);
+}
+
+/* ─── KPI STRIP ─────────────────────────────────────────── */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid var(--rule);
+  border-bottom: 3px solid var(--blue-pale);
+}
+.kpi-cell {
+  padding: 22px 24px;
+  border-right: 1px solid var(--rule);
+  background: var(--white);
+}
+.kpi-cell:last-child { border-right: none; }
+.kpi-num {
+  font-family: 'Merriweather', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--blue);
+  line-height: 1.1;
+}
+.kpi-label {
+  font-size: 11px;
+  color: var(--gray-dk);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+.kpi-sub {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9.5px;
+  color: var(--teal-mid);
+  margin-top: 5px;
+}
+.badge-real {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: var(--green-pale);
+  color: var(--green);
+  border-radius: 2px;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+.badge-est {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: var(--amber-pale);
+  color: var(--amber);
+  border-radius: 2px;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+
+/* ─── SECTION LAYOUT ────────────────────────────────────── */
+.section {
+  padding: 56px 80px;
+  border-bottom: 1px solid var(--rule);
+}
+.section:last-child { border-bottom: none; }
+.section.tinted { background: var(--off-white); }
+.section.clinical { background: var(--blue-pale); }
+
+.section-num {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--teal-mid);
+  margin-bottom: 8px;
+}
+.section-title {
+  font-family: 'Merriweather', serif;
+  font-size: clamp(20px, 2.4vw, 30px);
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+.section-lead {
+  font-size: 15px;
+  color: var(--gray-dk);
+  max-width: 760px;
+  margin-bottom: 40px;
+  font-weight: 300;
+  line-height: 1.8;
+  border-left: 3px solid var(--teal-light);
+  padding-left: 16px;
+}
+.col2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.col3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.col4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+
+/* ─── BONE TYPE CARDS ───────────────────────────────────── */
+.bone-card {
+  border: 1px solid var(--rule);
+  background: var(--white);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.bc-header {
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+}
+.bc-tag {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+  display: inline-block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.bc-name {
+  font-family: 'Merriweather', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+.bc-subtitle {
+  font-size: 11px;
+  color: var(--gray-md);
+  font-style: italic;
+}
+.bc-share {
+  position: absolute; right: 20px; top: 18px;
+  font-family: 'Merriweather', serif;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+}
+.bc-body { padding: 18px 20px; }
+.bc-body p {
+  font-size: 12.5px;
+  color: var(--gray-dk);
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+.bc-stats {
+  display: flex; gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule-light);
+  flex-wrap: wrap;
+}
+.bc-stat-v {
+  font-family: 'Merriweather', serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+.bc-stat-l {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--gray-md);
+  margin-top: 2px;
+}
+.list-check { list-style: none; margin-top: 10px; }
+.list-check li {
+  font-size: 12px;
+  color: var(--ink2);
+  padding: 3px 0 3px 18px;
+  position: relative;
+  line-height: 1.5;
+}
+.list-check li::before { position: absolute; left: 0; }
+.list-check li.pro::before  { content: '✓'; color: var(--green); font-weight: 700; }
+.list-check li.con::before  { content: '×'; color: var(--red); font-weight: 700; }
+
+/* Card accent colors */
+.bone-auto .bc-tag   { background: #EAF1FB; color: var(--blue); }
+.bone-auto .bc-share { color: var(--blue-light); }
+.bone-auto .bc-stat-v{ color: var(--blue); }
+.bone-auto           { border-top: 3px solid var(--blue); }
+
+.bone-allo .bc-tag   { background: var(--teal-pale); color: var(--teal); }
+.bone-allo .bc-share { color: var(--teal-light); }
+.bone-allo .bc-stat-v{ color: var(--teal); }
+.bone-allo           { border-top: 3px solid var(--teal); }
+
+.bone-xeno .bc-tag   { background: var(--green-pale); color: var(--green); }
+.bone-xeno .bc-share { color: var(--green); }
+.bone-xeno .bc-stat-v{ color: var(--green); }
+.bone-xeno           { border-top: 3px solid var(--green); }
+
+.bone-synt .bc-tag   { background: var(--amber-pale); color: var(--amber); }
+.bone-synt .bc-share { color: var(--amber); }
+.bone-synt .bc-stat-v{ color: var(--amber); }
+.bone-synt           { border-top: 3px solid var(--amber); }
+
+/* ─── HORIZONTAL BAR CHART ──────────────────────────────── */
+.bar-chart { margin-bottom: 32px; }
+.bar-row {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 10px;
+}
+.bar-lbl {
+  width: 160px; flex-shrink: 0;
+  font-size: 12px; font-weight: 600;
+  color: var(--ink2); text-align: right;
+}
+.bar-track {
+  flex: 1; height: 22px;
+  background: var(--gray-pale);
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--rule-light);
+}
+.bar-fill {
+  height: 100%; border-radius: 2px;
+  display: flex; align-items: center;
+  padding-left: 8px;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 10.5px; font-weight: 600;
+  color: white;
+}
+.bar-val {
+  width: 48px; font-size: 12px;
+  font-weight: 700; color: var(--ink2);
+  flex-shrink: 0;
+}
+.bar-note {
+  width: 60px; font-size: 10px;
+  color: var(--gray-md); flex-shrink: 0;
+}
+
+/* ─── SCENARIO TABLE ────────────────────────────────────── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  margin-bottom: 32px;
+}
+.data-table thead tr {
+  background: var(--navy);
+  color: white;
+}
+.data-table th {
+  padding: 11px 14px;
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: 'Source Code Pro', monospace;
+}
+.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--rule-light);
+  vertical-align: top;
+  line-height: 1.55;
+  color: var(--ink2);
+}
+.data-table tr:nth-child(even) td { background: var(--gray-pale); }
+.data-table tr:hover td { background: var(--blue-pale); }
+.winner-pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.wp-auto { background: #EAF1FB; color: var(--blue); }
+.wp-allo { background: var(--teal-pale); color: var(--teal); }
+.wp-xeno { background: var(--green-pale); color: var(--green); }
+.wp-synt { background: var(--amber-pale); color: var(--amber); }
+
+/* ─── STAR MATRIX ───────────────────────────────────────── */
+.matrix-table { width: 100%; border-collapse: collapse; margin-bottom: 32px; font-size: 12px; }
+.matrix-table th {
+  padding: 10px 12px;
+  background: var(--navy);
+  color: white;
+  font-size: 10px; letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: 'Source Code Pro', monospace;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.matrix-table th:first-child { text-align: left; }
+.matrix-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  text-align: center;
+  color: var(--ink2);
+}
+.matrix-table td:first-child { text-align: left; font-weight: 600; background: var(--gray-pale); }
+.matrix-table tr:nth-child(even) td:not(:first-child) { background: var(--off-white); }
+.dot-full  { color: var(--blue); font-size: 11px; }
+.dot-empty { color: var(--rule); font-size: 11px; }
+
+/* ─── REGION CARDS ──────────────────────────────────────── */
+.region-card {
+  border: 1px solid var(--rule);
+  background: var(--white);
+  padding: 24px;
+  border-radius: 2px;
+}
+.region-card.lead { border-top: 3px solid var(--blue); }
+.region-flag { font-size: 26px; margin-bottom: 8px; }
+.region-name { font-family: 'Merriweather', serif; font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.region-share { font-family: 'Merriweather', serif; font-size: 30px; font-weight: 900; color: var(--blue); line-height: 1; }
+.region-usd { font-size: 11px; color: var(--gray-md); margin-bottom: 12px; }
+.region-body { font-size: 12px; color: var(--gray-dk); line-height: 1.7; }
+.region-bone {
+  margin-top: 12px;
+  padding: 7px 11px;
+  background: var(--blue-pale);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue);
+  border-radius: 2px;
+}
+
+/* ─── COUNTRY TABLE ─────────────────────────────────────── */
+.country-list { margin-bottom: 32px; }
+.country-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule-light);
+}
+.c-rank {
+  font-family: 'Merriweather', serif;
+  font-size: 18px; font-weight: 700;
+  color: var(--gray-lt);
+  width: 28px; flex-shrink: 0;
+}
+.c-name { font-weight: 600; font-size: 13.5px; }
+.c-detail { font-size: 11px; color: var(--gray-md); margin-top: 1px; }
+.c-bar-wrap { flex: 1; height: 6px; background: var(--rule-light); border-radius: 3px; overflow: hidden; }
+.c-bar-fill { height: 100%; border-radius: 3px; }
+.c-value { font-family: 'Source Code Pro', monospace; font-size: 11.5px; font-weight: 600; color: var(--gray-dk); flex-shrink: 0; }
+
+/* ─── BRAND COMPARISON ──────────────────────────────────── */
+.brand-header {
+  display: grid;
+  grid-template-columns: 200px repeat(4, 1fr);
+  gap: 0;
+  margin-bottom: 0;
+}
+.brand-col-header {
+  padding: 18px 16px 14px;
+  border: 1px solid var(--rule);
+  border-bottom: none;
+  text-align: center;
+}
+.brand-col-header:first-child {
+  background: var(--navy);
+  border-color: var(--navy);
+  display: flex; align-items: flex-end;
+}
+.brand-logo-name {
+  font-family: 'Merriweather', serif;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+.brand-origin {
+  font-size: 10px;
+  font-family: 'Source Code Pro', monospace;
+  color: var(--gray-md);
+}
+.brand-indicator {
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  margin-bottom: 10px;
+}
+
+.brand-table-row {
+  display: grid;
+  grid-template-columns: 200px repeat(4, 1fr);
+  border: 1px solid var(--rule);
+  border-top: none;
+}
+.brand-table-row:nth-child(even) .brand-cell:not(:first-child) {
+  background: var(--gray-pale);
+}
+.brand-row-label {
+  padding: 13px 16px;
+  background: var(--off-white);
+  border-right: 1px solid var(--rule);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink2);
+  display: flex; align-items: center;
+}
+.brand-cell {
+  padding: 12px 14px;
+  border-right: 1px solid var(--rule);
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--ink2);
+  display: flex; align-items: center; justify-content: center;
+}
+.brand-cell:last-child { border-right: none; }
+.check-yes { color: var(--green); font-size: 15px; font-weight: 700; }
+.check-no  { color: var(--gray-lt); font-size: 15px; }
+.check-part{ color: var(--amber); font-size: 13px; font-weight: 700; }
+
+/* Brand color chips */
+.chip-nobel    { background: var(--nobel-light); color: var(--nobel); border: 1px solid rgba(0,48,135,0.15); }
+.chip-straumann{ background: var(--straumann-light); color: var(--straumann); border: 1px solid rgba(0,95,97,0.15); }
+.chip-neodent  { background: var(--neodent-light); color: var(--neodent); border: 1px solid rgba(212,64,0,0.15); }
+.chip-dentsply { background: var(--dentsply-light); color: var(--dentsply); border: 1px solid rgba(0,61,165,0.15); }
+
+.score-bar {
+  display: flex; gap: 3px; justify-content: center; align-items: center;
+}
+.score-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+}
+
+/* ─── TIMELINE ───────────────────────────────────────────── */
+.timeline { position: relative; padding-left: 32px; }
+.timeline::before {
+  content: '';
+  position: absolute; left: 8px; top: 6px; bottom: 6px;
+  width: 1px;
+  background: var(--rule);
+}
+.tl-item { position: relative; margin-bottom: 30px; }
+.tl-dot {
+  position: absolute; left: -28px; top: 5px;
+  width: 11px; height: 11px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+.tl-date {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 10px; color: var(--teal-mid);
+  letter-spacing: 1.5px; margin-bottom: 3px;
+  text-transform: uppercase;
+}
+.tl-title {
+  font-family: 'Merriweather', serif;
+  font-size: 14px; font-weight: 700;
+  color: var(--navy); margin-bottom: 5px;
+}
+.tl-body { font-size: 12.5px; color: var(--gray-dk); line-height: 1.65; }
+
+/* ─── CALLOUT BOX ───────────────────────────────────────── */
+.callout {
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--blue);
+  padding: 16px 20px;
+  background: var(--blue-pale);
+  margin: 24px 0;
+  font-size: 13.5px;
+  color: var(--ink2);
+  line-height: 1.7;
+}
+.callout.teal  { border-left-color: var(--teal); background: var(--teal-pale); }
+.callout.green { border-left-color: var(--green); background: var(--green-pale); }
+.callout.amber { border-left-color: var(--amber); background: var(--amber-pale); }
+
+/* ─── WINNER SECTION ────────────────────────────────────── */
+.winner-section {
+  background: var(--navy);
+  color: white;
+  padding: 56px 80px;
+}
+.winner-inner { max-width: 880px; }
+.winner-eyebrow {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 10px; letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--teal-light);
+  margin-bottom: 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.winner-eyebrow::before { content: ''; display: inline-block; width: 20px; height: 1px; background: var(--teal-light); }
+.winner-title {
+  font-family: 'Merriweather', serif;
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  color: white;
+}
+.winner-title em { font-style: normal; color: var(--teal-light); }
+.winner-body {
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.70);
+  max-width: 700px;
+  line-height: 1.8;
+  margin-bottom: 36px;
+  font-weight: 300;
+}
+.reasons-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+.reason-item {
+  border: 1px solid rgba(255,255,255,0.10);
+  padding: 18px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 2px;
+}
+.reason-icon { font-size: 22px; margin-bottom: 8px; }
+.reason-t { font-size: 12px; font-weight: 700; color: var(--teal-light); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+.reason-b { font-size: 11.5px; color: rgba(255,255,255,0.60); line-height: 1.6; }
+
+/* ─── PLAYER CARDS ──────────────────────────────────────── */
+.player-card {
+  border: 1px solid var(--rule);
+  background: var(--white);
+  padding: 20px;
+  border-radius: 2px;
+}
+.player-rank {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9px; letter-spacing: 2px;
+  color: white;
+  background: var(--navy);
+  padding: 2px 8px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.player-name { font-weight: 700; font-size: 13.5px; color: var(--navy); margin-bottom: 3px; }
+.player-origin { font-size: 11px; color: var(--gray-md); margin-bottom: 9px; }
+.player-prods { font-size: 11.5px; color: var(--ink2); line-height: 1.65; }
+.player-spec {
+  margin-top: 10px; padding-top: 8px;
+  border-top: 1px solid var(--rule-light);
+  font-size: 10px; color: var(--teal);
+  font-weight: 700; letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* ─── CHART VISUAL ──────────────────────────────────────── */
+.chart-label {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 9.5px; letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--teal-mid);
+  margin-bottom: 18px;
+}
+.growth-bars {
+  display: flex; gap: 10px; align-items: flex-end;
+  height: 140px; padding-bottom: 0;
+}
+.gb-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.gb-bar {
+  width: 100%;
+  background: var(--blue-mid);
+  border-radius: 2px 2px 0 0;
+  position: relative;
+  transition: height 0.5s ease;
+}
+.gb-bar.est { background: var(--blue-light); opacity: 0.75; }
+.gb-year { font-size: 10px; color: var(--gray-md); font-family: 'Source Code Pro', monospace; }
+.gb-value { font-size: 11px; font-weight: 700; color: var(--ink2); }
+.gb-year.active { color: var(--blue); font-weight: 700; }
+.gb-value.active { color: var(--blue); }
+
+/* ─── METHODOLOGY NOTE ──────────────────────────────────── */
+.method-note {
+  background: var(--gray-pale);
+  border: 1px solid var(--rule);
+  padding: 16px 20px;
+  font-size: 11.5px;
+  color: var(--gray-dk);
+  line-height: 1.7;
+  border-radius: 2px;
+  margin-bottom: 32px;
+}
+.method-note strong { color: var(--ink2); }
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+.report-footer {
+  background: var(--off-white);
+  border-top: 1px solid var(--rule);
+  padding: 28px 80px;
+  font-size: 11px;
+  color: var(--gray-md);
+  line-height: 1.7;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-brand {
+  font-family: 'Merriweather', serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+/* ─── DIVIDER ────────────────────────────────────────────── */
+hr.rule { border: none; border-top: 1px solid var(--rule); margin: 32px 0; }
+
+/* ─── RESP ───────────────────────────────────────────────── */
+@media (max-width: 860px) {
+  .cover { padding: 40px 28px; }
+  .section { padding: 40px 28px; }
+  .kpi-strip { grid-template-columns: repeat(3, 1fr); }
+  .col2, .col3, .col4 { grid-template-columns: 1fr; }
+  .brand-header, .brand-table-row { grid-template-columns: 1fr; }
+  .reasons-grid { grid-template-columns: 1fr; }
+  .report-footer { padding: 24px 28px; }
+  .winner-section { padding: 40px 28px; }
+}
+</style>
+</head>
+<body>
+<div class="report-wrap">
+
+<!-- ══════════════════════ COVER ══════════════════════════ -->
+<div class="cover">
+  <div class="cover-content">
+    <div class="cover-eyebrow">Global Comparative Research · Clinical Biomaterials</div>
+    <h1>Biomaterials in <span>Implantology</span>, Bone Regeneration & Alveolar Preservation</h1>
+    <p class="cover-sub">A data-driven market comparison of bone graft materials — xenografts, allografts, autografts and synthetics — across North America, Europe, Latin America and key global markets. Period: 2023–2025.</p>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Period</div>
+        <div class="cover-meta-value">2023 – 2025</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Scope</div>
+        <div class="cover-meta-value">Dental Implantology</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Segments</div>
+        <div class="cover-meta-value">4 Graft Types</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Brands Compared</div>
+        <div class="cover-meta-value">Nobel · Straumann · Neodent · Dentsply</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════ KPI STRIP ════════════════════════ -->
+<div class="kpi-strip">
+  <div class="kpi-cell">
+    <div class="kpi-num">$894 M</div>
+    <div class="kpi-label">Dental bone graft market 2023 <span class="badge-real">Real</span></div>
+    <div class="kpi-sub">Global baseline</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-num">$971 M</div>
+    <div class="kpi-label">Market size 2024 <span class="badge-real">Real</span></div>
+    <div class="kpi-sub">+8.6% YoY</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-num">$1.06 B</div>
+    <div class="kpi-label">Projected 2025 <span class="badge-est">Est.</span></div>
+    <div class="kpi-sub">CAGR 9.2%</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-num">49.3%</div>
+    <div class="kpi-label">Xenograft market share dental 2023 <span class="badge-real">Real</span></div>
+    <div class="kpi-sub">Dominant segment</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-num">37.3%</div>
+    <div class="kpi-label">Socket preservation procedures 2023 <span class="badge-real">Real</span></div>
+    <div class="kpi-sub">Top application</div>
+  </div>
+</div>
+
+<!-- ══════════════════════ METHODOLOGY ════════════════════ -->
+<div class="section tinted">
+  <div class="method-note">
+    <strong>Methodology Note:</strong> This report integrates verified data from Grand View Research, Polaris Market Research, Precedence Research, and SNS Insider (published 2023–2025). Data tagged <span class="badge-real">Real</span> originates from peer-reviewed market reports; data tagged <span class="badge-est">Est.</span> represents projections calculated from documented CAGRs. Clinical preference data is based on published systematic reviews, ITI Consensus Statements, and regional professional surveys. The dental bone graft segment (the focus of this report) is a sub-segment of the broader bone graft market ($3.2B total including orthopedics and spine, 2024).
+  </div>
+
+  <!-- Market growth chart -->
+  <div class="chart-label">Dental Bone Graft Market — Growth 2020–2025 (USD Millions)</div>
+  <div class="growth-bars">
+    <div class="gb-col">
+      <div class="gb-bar" style="height:54px;"></div>
+      <div class="gb-year">2020</div>
+      <div class="gb-value">$651M</div>
+    </div>
+    <div class="gb-col">
+      <div class="gb-bar" style="height:66px;"></div>
+      <div class="gb-year">2021</div>
+      <div class="gb-value">$710M</div>
+    </div>
+    <div class="gb-col">
+      <div class="gb-bar" style="height:80px;"></div>
+      <div class="gb-year">2022</div>
+      <div class="gb-value">$779M</div>
+    </div>
+    <div class="gb-col">
+      <div class="gb-bar" style="height:100px; background: var(--teal-mid);"></div>
+      <div class="gb-year active">★ 2023</div>
+      <div class="gb-value active">$894M</div>
+    </div>
+    <div class="gb-col">
+      <div class="gb-bar" style="height:112px; background: var(--blue);"></div>
+      <div class="gb-year">2024</div>
+      <div class="gb-value">$971M</div>
+    </div>
+    <div class="gb-col">
+      <div class="gb-bar est" style="height:126px;"></div>
+      <div class="gb-year">2025e</div>
+      <div class="gb-value">$1,060M</div>
+    </div>
+  </div>
+  <p style="font-size:10.5px; color:var(--gray-md); margin-top:8px;">Sources: Polaris Market Research · SNS Insider · Grand View Research · Bars are proportional to period maximum</p>
+</div>
+
+<!-- ══════════════════ SECTION 01 — BONE TYPES ════════════ -->
+<div class="section">
+  <div class="section-num">Section 01 · Biomaterial Classification</div>
+  <h2 class="section-title">The Four Categories of Bone Graft in Implantology</h2>
+  <p class="section-lead">Each graft category has a distinct biological mechanism, clinical indication profile, risk-benefit ratio and market dynamic. Understanding these differences is the foundation of evidence-based material selection.</p>
+
+  <div class="col2" style="margin-bottom:32px;">
+
+    <!-- AUTOGRAFT -->
+    <div class="bone-card bone-auto">
+      <div class="bc-header">
+        <div class="bc-tag">Biological Gold Standard</div>
+        <div class="bc-share">~7%</div>
+        <div class="bc-name">Autograft</div>
+        <div class="bc-subtitle">Patient's own bone — chin, ramus, iliac crest</div>
+      </div>
+      <div class="bc-body">
+        <p>The historical gold standard. Contains living osteogenic cells, endogenous growth factors (BMP-2, BMP-7, TGF-β) and perfect immunological compatibility. Use has steadily declined in routine implantology due to donor site morbidity, but remains irreplaceable for large reconstructive defects.</p>
+        <ul class="list-check">
+          <li class="pro">Osteogenic + osteoinductive + osteoconductive simultaneously</li>
+          <li class="pro">No disease transmission risk</li>
+          <li class="pro">Highest documented integration rate</li>
+          <li class="con">Requires second surgical site (morbidity, patient acceptance)</li>
+          <li class="con">Limited volume available</li>
+          <li class="con">Longer operative time and recovery</li>
+        </ul>
+        <div class="bc-stats">
+          <div><div class="bc-stat-v">~7%</div><div class="bc-stat-l">Dental market share</div></div>
+          <div><div class="bc-stat-v">95%+</div><div class="bc-stat-l">Clinical success</div></div>
+          <div><div class="bc-stat-v">↓ Declining</div><div class="bc-stat-l">2023–2025 trend</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ALLOGRAFT -->
+    <div class="bone-card bone-allo">
+      <div class="bc-header">
+        <div class="bc-tag">Human Tissue Bank</div>
+        <div class="bc-share">~27%</div>
+        <div class="bc-name">Allograft</div>
+        <div class="bc-subtitle">Cadaveric human bone — FDBA / DFDBA</div>
+      </div>
+      <div class="bc-body">
+        <p>Sourced from certified tissue banks (AATB-accredited in the US). FDBA (freeze-dried) provides osteoconduction; DFDBA (demineralized) additionally exposes BMPs for osteoinduction. Dominant in the orthopedic segment globally (&gt;55% of total bone graft market) and historically preferred in North America for dental applications.</p>
+        <ul class="list-check">
+          <li class="pro">No donor site surgery required</li>
+          <li class="pro">High availability; multiple forms: particles, blocks, putty, gel</li>
+          <li class="pro">DFDBA: osteoinductive with 87–94.3% documented fusion success</li>
+          <li class="con">Theoretical disease transmission risk (very low with modern processing)</li>
+          <li class="con">Biological variability between lots</li>
+          <li class="con">Higher cost than xenograft</li>
+        </ul>
+        <div class="bc-stats">
+          <div><div class="bc-stat-v">~27%</div><div class="bc-stat-l">Dental market share</div></div>
+          <div><div class="bc-stat-v">87–94%</div><div class="bc-stat-l">Clinical success</div></div>
+          <div><div class="bc-stat-v">→ Stable</div><div class="bc-stat-l">2023–2025 trend</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- XENOGRAFT -->
+    <div class="bone-card bone-xeno">
+      <div class="bc-header">
+        <div class="bc-tag">Global Market Leader</div>
+        <div class="bc-share">49.3%</div>
+        <div class="bc-name">Xenograft</div>
+        <div class="bc-subtitle">Bovine / porcine / equine origin — Bio-Oss®, Cerabone®, OsteoBiol®</div>
+      </div>
+      <div class="bc-body">
+        <p>Deproteinized bovine bone mineral (DBBM) is the most widely used biomaterial in oral implantology worldwide. Its highly porous mineral architecture closely mimics cancellous human bone, providing an optimal osteoconductive scaffold. Slow resorption rate is a clinically significant advantage for long-term ridge volume maintenance.</p>
+        <ul class="list-check">
+          <li class="pro">Largest market availability and industrial-scale supply</li>
+          <li class="pro">Optimal pore architecture for osteoconduction and vascularization</li>
+          <li class="pro">Slow resorption → sustained volume maintenance</li>
+          <li class="pro">Cost-effective vs. allograft; over 1,200 indexed publications for Bio-Oss®</li>
+          <li class="con">Not osteoinductive or osteogenic on its own</li>
+          <li class="con">Cultural/religious restrictions (bovine, porcine)</li>
+        </ul>
+        <div class="bc-stats">
+          <div><div class="bc-stat-v">49.3%</div><div class="bc-stat-l">Dental market 2023</div></div>
+          <div><div class="bc-stat-v">#1 Global</div><div class="bc-stat-l">Most used material</div></div>
+          <div><div class="bc-stat-v">↑ Dominant</div><div class="bc-stat-l">2023–2025 trend</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ALLOPLAST / SYNTHETIC -->
+    <div class="bone-card bone-synt">
+      <div class="bc-header">
+        <div class="bc-tag">Fastest Growing Segment</div>
+        <div class="bc-share">~16%</div>
+        <div class="bc-name">Synthetic (Alloplast)</div>
+        <div class="bc-subtitle">β-TCP, HA, BCP, bioactive glass — NovaBone®, Vitoss®, BoneCeramic®</div>
+      </div>
+      <div class="bc-body">
+        <p>Synthetics represent the highest projected growth segment (CAGR &gt;10.6%, 2025–2034). Manufactured from hydroxyapatite, β-tricalcium phosphate or biphasic combinations, they offer reproducible composition, zero biological risk and universal cultural acceptance. Innovation in 3D scaffolds and bioactive glass is actively accelerating adoption.</p>
+        <ul class="list-check">
+          <li class="pro">Zero disease transmission risk</li>
+          <li class="pro">Unlimited availability; fully controlled composition</li>
+          <li class="pro">Culturally and religiously neutral — universal acceptance</li>
+          <li class="pro">Active innovation: 3D-printed scaffolds, bioceramic composites</li>
+          <li class="con">Limited osteoinductive properties vs. organic alternatives</li>
+          <li class="con">Variable resorption rates across formulations</li>
+        </ul>
+        <div class="bc-stats">
+          <div><div class="bc-stat-v">~16%</div><div class="bc-stat-l">Dental market share</div></div>
+          <div><div class="bc-stat-v">+10.6%</div><div class="bc-stat-l">CAGR projected</div></div>
+          <div><div class="bc-stat-v">↑↑ Rapid</div><div class="bc-stat-l">2023–2025 trend</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Market Share Bars -->
+  <div class="chart-label">Market Share by Graft Type — Dental Segment (2023)</div>
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-lbl">Xenograft</div>
+      <div class="bar-track"><div class="bar-fill" style="width:49.3%;background:linear-gradient(90deg,#1E7A4A,#38A86A);">49.3%</div></div>
+      <div class="bar-val">49.3%</div>
+      <div class="bar-note"><span class="badge-real">Real</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Allograft</div>
+      <div class="bar-track"><div class="bar-fill" style="width:27%;background:linear-gradient(90deg,#00717A,#00A0AD);">~27%</div></div>
+      <div class="bar-val">~27%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Synthetic</div>
+      <div class="bar-track"><div class="bar-fill" style="width:16%;background:linear-gradient(90deg,#B06000,#D4820A);">~16%</div></div>
+      <div class="bar-val">~16%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Autograft</div>
+      <div class="bar-track"><div class="bar-fill" style="width:7%;background:linear-gradient(90deg,#1356A0,#2873C8);">~7%</div></div>
+      <div class="bar-val">~7%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+  </div>
+
+  <hr class="rule">
+  <div class="chart-label">Distribution by Clinical Application (2023)</div>
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-lbl">Socket preservation</div>
+      <div class="bar-track"><div class="bar-fill" style="width:37.3%;background:linear-gradient(90deg,#1356A0,#2873C8);">37.3%</div></div>
+      <div class="bar-val">37.3%</div>
+      <div class="bar-note"><span class="badge-real">Real</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Ridge augmentation</div>
+      <div class="bar-track"><div class="bar-fill" style="width:26%;background:linear-gradient(90deg,#00717A,#00A0AD);">~26%</div></div>
+      <div class="bar-val">~26%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Sinus augmentation</div>
+      <div class="bar-track"><div class="bar-fill" style="width:20%;background:linear-gradient(90deg,#1E7A4A,#38A86A);">~20%</div></div>
+      <div class="bar-val">~20%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-lbl">Periodontal defects</div>
+      <div class="bar-track"><div class="bar-fill" style="width:16%;background:linear-gradient(90deg,#B06000,#D4820A);">~16%</div></div>
+      <div class="bar-val">~16%</div>
+      <div class="bar-note"><span class="badge-est">Est.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ SECTION 02 — CLINICAL SCENARIOS ══════ -->
+<div class="section tinted">
+  <div class="section-num">Section 02 · Clinical Scenarios</div>
+  <h2 class="section-title">When Does Each Material Shine?</h2>
+  <p class="section-lead">Optimal material choice depends on the clinical scenario, defect type, patient factors and expected outcomes. The matrix below integrates published clinical evidence and documented regional preferences.</p>
+
+  <!-- Comparative Matrix -->
+  <div class="chart-label" style="margin-bottom:10px;">Performance Matrix by Biological Property</div>
+  <div style="overflow-x:auto;margin-bottom:32px;">
+    <table class="matrix-table">
+      <thead>
+        <tr>
+          <th style="text-align:left;width:22%;">Property / Criterion</th>
+          <th>Autograft</th>
+          <th>Allograft</th>
+          <th>Xenograft</th>
+          <th>Synthetic</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Osteogenesis</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●</span><span class="dot-empty">●●●</span></td>
+          <td><span class="dot-full">●</span><span class="dot-empty">●●●●</span></td>
+          <td><span class="dot-full">●</span><span class="dot-empty">●●●●</span></td>
+        </tr>
+        <tr>
+          <td>Osteoinduction</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●</span><span class="dot-empty">●●●●</span></td>
+          <td><span class="dot-full">●●</span><span class="dot-empty">●●●</span></td>
+        </tr>
+        <tr>
+          <td>Osteoconduction</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+        </tr>
+        <tr>
+          <td>Clinical availability</td>
+          <td><span class="dot-full">●●</span><span class="dot-empty">●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+        </tr>
+        <tr>
+          <td>Cost-effectiveness</td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+        </tr>
+        <tr>
+          <td>Cultural acceptance</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+        </tr>
+        <tr>
+          <td>Volume maintenance (long-term)</td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+        </tr>
+        <tr>
+          <td>Biological safety</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+        </tr>
+        <tr>
+          <td>Evidence base (indexed publications)</td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●●</span><span class="dot-empty">●</span></td>
+          <td><span class="dot-full">●●●●●</span></td>
+          <td><span class="dot-full">●●●</span><span class="dot-empty">●●</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Scenario-by-procedure table -->
+  <div class="chart-label" style="margin-bottom:10px;">Recommended Material by Clinical Procedure</div>
+  <div style="overflow-x:auto;">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width:20%">Clinical Procedure</th>
+          <th style="width:17%">Recommended Material</th>
+          <th style="width:35%">Clinical Rationale</th>
+          <th style="width:13%">Regional Preference</th>
+          <th style="width:15%">Evidence Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Post-extraction socket preservation</strong></td>
+          <td><span class="winner-pill wp-xeno">Xenograft (DBBM)</span></td>
+          <td>Bovine DBBM (Bio-Oss®) has the strongest evidence for minimizing post-extraction alveolar resorption. Slow resorption maintains crestal volume until implant placement.</td>
+          <td>Global · LATAM · Europe</td>
+          <td>High — multilevel RCTs, systematic reviews</td>
+        </tr>
+        <tr>
+          <td><strong>Lateral window sinus lift</strong></td>
+          <td><span class="winner-pill wp-xeno">Xenograft</span> + <span class="winner-pill wp-auto">Autograft</span></td>
+          <td>DBBM + autologous bone remains the documented standard. For large vertical deficiencies (&gt;8 mm), autograft improves new bone formation. Xenograft alone is validated for lower deficiency cases.</td>
+          <td>Europe · North America</td>
+          <td>High — meta-analyses (Tan et al., Pjetursson et al.)</td>
+        </tr>
+        <tr>
+          <td><strong>Horizontal GBR / ridge augmentation</strong></td>
+          <td><span class="winner-pill wp-xeno">Xenograft</span> + membrane</td>
+          <td>DBBM particles under collagen membrane is the most documented GBR protocol. Xenograft acts as a space filler while native bone regenerates. Highest reported predictability.</td>
+          <td>Europe · Global</td>
+          <td>High — Cochrane systematic reviews</td>
+        </tr>
+        <tr>
+          <td><strong>Periodontal intrabony defects</strong></td>
+          <td><span class="winner-pill wp-allo">Allograft (DFDBA)</span></td>
+          <td>DFDBA is the gold standard in periodontal regeneration. Demineralization exposes BMPs, providing osteoinductive potential. Clinically superior to xenograft in active periodontal defects.</td>
+          <td>North America</td>
+          <td>High — classic RCTs (Bowers et al., Mellonig et al.)</td>
+        </tr>
+        <tr>
+          <td><strong>Peri-implant defects (peri-implantitis)</strong></td>
+          <td><span class="winner-pill wp-xeno">Xenograft</span> + <span class="winner-pill wp-synt">Synthetic</span></td>
+          <td>In clean, debrided peri-implant cavities, bovine xenograft with rough surface or β-TCP/HA combinations show documented regeneration. Synthetics are gaining evidence in this indication.</td>
+          <td>Europe · Asia</td>
+          <td>Moderate — prospective studies</td>
+        </tr>
+        <tr>
+          <td><strong>Large reconstruction (partial maxillectomy)</strong></td>
+          <td><span class="winner-pill wp-auto">Autograft (iliac)</span></td>
+          <td>For major defects (&gt;2 cm), autologous iliac crest graft remains irreplaceable due to osteogenic capacity and volume available. Substitutes are insufficient at this scale.</td>
+          <td>All markets</td>
+          <td>Very high — reconstructive surgery standards</td>
+        </tr>
+        <tr>
+          <td><strong>Transcrestal sinus lift (osteotomes, &lt;4mm)</strong></td>
+          <td><span class="winner-pill wp-xeno">Xenograft</span> / <span class="winner-pill wp-synt">Synthetic</span></td>
+          <td>For &lt;3–4 mm vertical gains via transcrestal approach, xenograft and fine-particle β-TCP are clinically equivalent. Selection depends on cost and operator familiarity.</td>
+          <td>Global</td>
+          <td>Moderate — case series, cohort studies</td>
+        </tr>
+        <tr>
+          <td><strong>Emerging markets / no tissue bank access</strong></td>
+          <td><span class="winner-pill wp-synt">Synthetic (β-TCP/HA)</span></td>
+          <td>Where xenograft access is limited by regulation, distribution or cost (rural LATAM, Sub-Saharan Africa), HA/β-TCP synthetics are the most accessible and culturally neutral alternative. Highest CAGR in segment.</td>
+          <td>LATAM · Emerging</td>
+          <td>Moderate — 3–5 year follow-up studies</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ════════════════ SECTION 03 — REGIONAL ANALYSIS ══════ -->
+<div class="section">
+  <div class="section-num">Section 03 · Regional Market Analysis</div>
+  <h2 class="section-title">Geographic Market Distribution 2023–2025</h2>
+  <p class="section-lead">Market behavior varies significantly by region, driven by regulatory environment, clinical infrastructure, purchasing power and professional preference. Each region presents a distinct graft adoption profile.</p>
+
+  <div class="col3" style="margin-bottom:32px;">
+
+    <div class="region-card lead">
+      <div class="region-flag">🇺🇸🇨🇦</div>
+      <div class="region-name">North America</div>
+      <div class="region-share">47.7%</div>
+      <div class="region-usd">USD $1,525M of total market (2024) <span class="badge-real">Real</span></div>
+      <div class="region-body">Largest and most mature market. US alone accounts for ~$1,250M. High specialist density (60.8 dentists/100k). AATB-certified tissue bank infrastructure enables strong allograft adoption, historically co-leading with xenograft. FDA oversight creates high regulatory standards but also strong product pipeline. CAGR 5.73% projected. Most active market for synthetic innovation (NovaBone FDA clearances, Kuros MagnetOs® approval Jan 2024).</div>
+      <div class="region-bone">🦴 Top materials: Allograft (FDBA/DFDBA) co-leading with Bovine Xenograft</div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-flag">🇩🇪🇮🇹🇪🇸</div>
+      <div class="region-name">Europe</div>
+      <div class="region-share">24.2%</div>
+      <div class="region-usd">USD $775M of total market (2024) <span class="badge-real">Real</span></div>
+      <div class="region-body">Heavily regulated market (MDR 2017/745). Germany, Italy and Spain represent &gt;60% of European volume. Strongest global dominance of bovine xenograft — Bio-Oss® (Geistlich, Switzerland) is the reference product. The ITI (Bern) has established GBR with xenograft + collagen membrane as the documented clinical standard globally. CAGR 6.2% projected (higher than North America). Germany is the largest individual market. Italy: OsteoBiol® porcine xenograft (Tecnoss) has strong regional penetration.</div>
+      <div class="region-bone">🦴 Top material: Bovine xenograft (Bio-Oss®, Cerabone®)</div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-flag">🇧🇷🇲🇽🇨🇴🇦🇷</div>
+      <div class="region-name">Latin America</div>
+      <div class="region-share">~6–8%</div>
+      <div class="region-usd">USD $180–240M estimated (2024) <span class="badge-est">Est.</span></div>
+      <div class="region-body">Fastest-growing region (CAGR 9–11% est.). Brazil leads with ~45% of regional volume; followed by Mexico, Colombia and Argentina. Geistlich acquired Bionnovation Biomedical (Brazil, April 2024) to strengthen its position. Dental tourism drives demand in Mexico (#8 globally) and Colombia (#10). Autograft maintains relevant use due to access and cost limitations. Synthetics (β-TCP) growing rapidly in mid-tier clinics. Mexico: hub for dental tourism — Tijuana, Los Algodones, Monterrey concentration.</div>
+      <div class="region-bone">🦴 Top materials: Bovine xenograft + Synthetic (β-TCP)</div>
+    </div>
+
+  </div>
+
+  <!-- Top 10 Countries -->
+  <div class="chart-label">Top 10 Markets by Sales Volume 2023–2025</div>
+  <div class="col2">
+    <div class="country-list">
+      <div class="country-item">
+        <div class="c-rank">1</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇺🇸 United States</div><div class="c-detail">~$1,250M · Allograft + Xenograft co-lead</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:100%;background:var(--blue);"></div></div>
+        <div class="c-value">$1,250M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">2</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇩🇪 Germany</div><div class="c-detail">~$220M · Bovine xenograft dominant</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:80%;background:var(--teal-mid);"></div></div>
+        <div class="c-value">$220M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">3</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇯🇵 Japan</div><div class="c-detail">~$180M · Conservative market · β-TCP leads</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:72%;background:var(--blue-mid);"></div></div>
+        <div class="c-value">$180M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">4</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇧🇷 Brazil</div><div class="c-detail">~$110M · LATAM leader · Double-digit CAGR</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:60%;background:var(--green);"></div></div>
+        <div class="c-value">$110M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">5</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇮🇹 Italy</div><div class="c-detail">~$95M · OsteoBiol® porcine stronghold</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:54%;background:var(--teal);"></div></div>
+        <div class="c-value">$95M</div>
+      </div>
+    </div>
+    <div class="country-list">
+      <div class="country-item">
+        <div class="c-rank">6</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇨🇳 China</div><div class="c-detail">~$90M · Domestic synthetics expanding</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:50%;background:var(--red);"></div></div>
+        <div class="c-value">$90M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">7</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇪🇸 Spain</div><div class="c-detail">~$85M · Dental tourism active · Xenograft primary</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:46%;background:var(--teal);"></div></div>
+        <div class="c-value">$85M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">8</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇲🇽 Mexico</div><div class="c-detail">~$55M · Major dental tourism hub · Xenograft + β-TCP</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:38%;background:var(--amber);"></div></div>
+        <div class="c-value">$55M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">9</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇰🇷 South Korea</div><div class="c-detail">~$50M · Advanced synthetics + export focus</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:34%;background:var(--blue-mid);"></div></div>
+        <div class="c-value">$50M</div>
+      </div>
+      <div class="country-item">
+        <div class="c-rank">10</div>
+        <div class="c-info" style="flex:1"><div class="c-name">🇨🇴 Colombia</div><div class="c-detail">~$28M · 12%+ CAGR · Xenograft leading</div></div>
+        <div class="c-bar-wrap"><div class="c-bar-fill" style="width:24%;background:var(--green);"></div></div>
+        <div class="c-value">$28M</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ SECTION 04 — BRAND COMPARISON ════════ -->
+<div class="section tinted">
+  <div class="section-num">Section 04 · Implant Company Comparison</div>
+  <h2 class="section-title">Nobel Biocare vs. Straumann vs. Neodent vs. Dentsply Sirona</h2>
+  <p class="section-lead">The four largest dental implant companies each approach the bone regeneration biomaterials space differently — from fully integrated portfolios to strategic partnerships. Their biomaterial strategies directly shape clinical adoption patterns globally.</p>
+
+  <!-- Brand overview cards -->
+  <div class="col4" style="margin-bottom:32px;">
+    <div class="region-card" style="border-top:4px solid var(--nobel);">
+      <div style="font-size:11px;font-family:'Source Code Pro',monospace;color:var(--gray-md);margin-bottom:6px;">ENVISTA GROUP</div>
+      <div style="font-weight:800;font-size:16px;color:var(--nobel);margin-bottom:3px;">Nobel Biocare</div>
+      <div style="font-size:11px;color:var(--gray-md);margin-bottom:10px;">🇨🇭 Switzerland · Est. 1981</div>
+      <div style="font-size:12px;color:var(--ink2);line-height:1.65;">Pioneer of osseointegration. NobelGuide® digital workflow integrates biomaterials with implant planning. Part of Envista Holdings since 2019. Focus on premium, digital-first clinical workflows.</div>
+      <div style="margin-top:12px;padding:7px 10px;background:var(--nobel-light);font-size:11px;font-weight:700;color:var(--nobel);border-radius:2px;">Market: Premium · Digital-focused</div>
+    </div>
+    <div class="region-card" style="border-top:4px solid var(--straumann);">
+      <div style="font-size:11px;font-family:'Source Code Pro',monospace;color:var(--gray-md);margin-bottom:6px;">STRAUMANN GROUP</div>
+      <div style="font-weight:800;font-size:16px;color:var(--straumann);margin-bottom:3px;">Straumann</div>
+      <div style="font-size:11px;color:var(--gray-md);margin-bottom:10px;">🇨🇭 Switzerland · Est. 1954</div>
+      <div style="font-size:12px;color:var(--ink2);line-height:1.65;">Largest dental implant company by revenue. Acquired Neodent (2012), SpeedCast, and multiple biomaterial companies. ITI (International Team for Implantology) is affiliated and drives global clinical education on GBR protocols.</div>
+      <div style="margin-top:12px;padding:7px 10px;background:var(--straumann-light);font-size:11px;font-weight:700;color:var(--straumann);border-radius:2px;">Market: Premium + Mass market via Neodent</div>
+    </div>
+    <div class="region-card" style="border-top:4px solid var(--neodent);">
+      <div style="font-size:11px;font-family:'Source Code Pro',monospace;color:var(--gray-md);margin-bottom:6px;">STRAUMANN GROUP</div>
+      <div style="font-weight:800;font-size:16px;color:var(--neodent);margin-bottom:3px;">Neodent</div>
+      <div style="font-size:11px;color:var(--gray-md);margin-bottom:10px;">🇧🇷 Brazil · Est. 1993 (acq. 2012)</div>
+      <div style="font-size:12px;color:var(--ink2);line-height:1.65;">Brazil's largest implant brand and dominant force in LATAM. Value-segment positioning vs. premium Straumann parent brand. Strong distribution network in Mexico, Colombia, Argentina. Critical for understanding LATAM bone graft adoption patterns.</div>
+      <div style="margin-top:12px;padding:7px 10px;background:var(--neodent-light);font-size:11px;font-weight:700;color:var(--neodent);border-radius:2px;">Market: Value/mid-tier · LATAM leader</div>
+    </div>
+    <div class="region-card" style="border-top:4px solid var(--dentsply);">
+      <div style="font-size:11px;font-family:'Source Code Pro',monospace;color:var(--gray-md);margin-bottom:6px;">DENTSPLY SIRONA</div>
+      <div style="font-weight:800;font-size:16px;color:var(--dentsply);margin-bottom:3px;">Dentsply Sirona</div>
+      <div style="font-size:11px;color:var(--gray-md);margin-bottom:10px;">🇺🇸 USA · Formed 2016</div>
+      <div style="font-size:12px;color:var(--ink2);line-height:1.65;">World's largest dental products company (&gt;$4B revenue). Broadest portfolio: implants, regenerative, digital, restorative. Symbios Allograft line enhanced in 2024. creos™ regenerative line (now under Nobel/Envista) separates biomaterial strategies post-merger reorganization.</div>
+      <div style="margin-top:12px;padding:7px 10px;background:var(--dentsply-light);font-size:11px;font-weight:700;color:var(--dentsply);border-radius:2px;">Market: All segments · Broadest portfolio</div>
+    </div>
+  </div>
+
+  <!-- Detailed brand comparison table -->
+  <div class="chart-label" style="margin-bottom:10px;">Biomaterial Portfolio & Regenerative Strategy Comparison</div>
+
+  <div class="brand-header">
+    <div class="brand-col-header" style="background:var(--navy);"><span style="font-family:'Source Code Pro',monospace;font-size:10px;letter-spacing:2px;color:rgba(255,255,255,0.5);text-transform:uppercase;">Criterion</span></div>
+    <div class="brand-col-header chip-nobel">
+      <div class="brand-indicator" style="background:var(--nobel);"></div>
+      <div class="brand-logo-name" style="color:var(--nobel);">Nobel Biocare</div>
+      <div class="brand-origin">Envista · 🇨🇭</div>
+    </div>
+    <div class="brand-col-header chip-straumann">
+      <div class="brand-indicator" style="background:var(--straumann);"></div>
+      <div class="brand-logo-name" style="color:var(--straumann);">Straumann</div>
+      <div class="brand-origin">Straumann Group · 🇨🇭</div>
+    </div>
+    <div class="brand-col-header chip-neodent">
+      <div class="brand-indicator" style="background:var(--neodent);"></div>
+      <div class="brand-logo-name" style="color:var(--neodent);">Neodent</div>
+      <div class="brand-origin">Straumann Group · 🇧🇷</div>
+    </div>
+    <div class="brand-col-header chip-dentsply">
+      <div class="brand-indicator" style="background:var(--dentsply);"></div>
+      <div class="brand-logo-name" style="color:var(--dentsply);">Dentsply Sirona</div>
+      <div class="brand-origin">Dentsply · 🇺🇸</div>
+    </div>
+  </div>
+
+  <!-- rows -->
+  <div class="brand-table-row">
+    <div class="brand-row-label">Own Bone Graft Brand</div>
+    <div class="brand-cell chip-nobel"><span class="check-part">◑</span>&nbsp;<small>creos™ syntogain (synthetic via NovaBone)</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>Straumann® Membrane · botiss partnership</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-part">◑</span>&nbsp;<small>Relies on Straumann Group ecosystem</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Symbios® Allograft (enhanced 2024)</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Xenograft Product</div>
+    <div class="brand-cell chip-nobel"><span class="check-no">—</span>&nbsp;<small>No proprietary xeno product</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>Cerabone® / Jason® (via botiss collaboration)</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-yes">✓</span>&nbsp;<small>Distributed via Straumann Group supply chain</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-no">—</span>&nbsp;<small>No proprietary xeno; recommends third-party</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Allograft Product</div>
+    <div class="brand-cell chip-nobel"><span class="check-no">—</span>&nbsp;<small>No proprietary allograft line</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-part">◑</span>&nbsp;<small>Maxgraft® (via botiss / third-party)</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-no">—</span>&nbsp;<small>Limited in LATAM access</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Symbios® Allograft · Full FDBA/DFDBA line</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Synthetic / Alloplast</div>
+    <div class="brand-cell chip-nobel"><span class="check-yes">✓</span>&nbsp;<small>creos™ syntogain (NovaBone partnership 2025)</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>BoneCeramic® (HA/β-TCP biphasic, key product)</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-part">◑</span>&nbsp;<small>BoneCeramic® distributed in select markets</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Symbios® Synthetic · NovaBone glass options</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Collagen Membrane</div>
+    <div class="brand-cell chip-nobel"><span class="check-yes">✓</span>&nbsp;<small>creos™ xenoprotect (porcine origin)</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>Jason® membrane (native collagen, via botiss)</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-yes">✓</span>&nbsp;<small>GenDerm® membrane — key LATAM product</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Regenity® (China approved Sep 2024) + US line</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Digital GBR Planning Integration</div>
+    <div class="brand-cell chip-nobel"><span class="check-yes">✓✓</span>&nbsp;<small>NobelGuide® — most advanced digital workflow</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>coDiagnostiX® + Straumann® CARES</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-part">◑</span>&nbsp;<small>Basic digital protocols via Straumann network</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Sidexis / Cerec integration for digital GBR</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">LATAM Market Penetration</div>
+    <div class="brand-cell chip-nobel"><span class="check-part">◑</span>&nbsp;<small>Present but premium-priced; limited mid-tier</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓</span>&nbsp;<small>Strong via Neodent distribution network</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-yes">✓✓</span>&nbsp;<small>Dominant in Brazil; top 3 in MX, CO, AR, CL</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Strong B2B presence; implant + regen combined</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Europe Market Penetration</div>
+    <div class="brand-cell chip-nobel"><span class="check-yes">✓✓</span>&nbsp;<small>Premium European segment leader</small></div>
+    <div class="brand-cell chip-straumann"><span class="check-yes">✓✓</span>&nbsp;<small>Market leader by revenue in Europe</small></div>
+    <div class="brand-cell chip-neodent"><span class="check-part">◑</span>&nbsp;<small>Growing in SE Europe, Eastern markets</small></div>
+    <div class="brand-cell chip-dentsply"><span class="check-yes">✓</span>&nbsp;<small>Strong in Germany, France, UK</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Primary Bone Graft Strategy</div>
+    <div class="brand-cell chip-nobel"><small style="color:var(--navy);font-weight:600;">Synthetic + partnerships; digital workflow integration</small></div>
+    <div class="brand-cell chip-straumann"><small style="color:var(--straumann);font-weight:600;">Full portfolio via botiss collab; BoneCeramic® as flagship</small></div>
+    <div class="brand-cell chip-neodent"><small style="color:var(--neodent);font-weight:600;">Access strategy: affordable grafts + implants bundle LATAM</small></div>
+    <div class="brand-cell chip-dentsply"><small style="color:var(--dentsply);font-weight:600;">Broadest portfolio; Symbios allograft as anchor product</small></div>
+  </div>
+  <div class="brand-table-row">
+    <div class="brand-row-label">Key Strategic Move 2023–2025</div>
+    <div class="brand-cell chip-nobel"><small>creos™–NovaBone partnership (Jan 2025) for bioactive glass in Europe</small></div>
+    <div class="brand-cell chip-straumann"><small>botiss collaboration deepened; ITI education on GBR protocols globally</small></div>
+    <div class="brand-cell chip-neodent"><small>Expanded LATAM distribution hubs; accelerated MX + CO market development</small></div>
+    <div class="brand-cell chip-dentsply"><small>Symbios Allograft enhancement (Jul 2024); Regenity China approval (Sep 2024)</small></div>
+  </div>
+
+  <div class="callout" style="margin-top:24px;">
+    <strong>Key Insight:</strong> None of the four brands dominates the xenograft space — that role belongs to Geistlich (Bio-Oss®) and botiss (Cerabone®), which operate as independent biomaterial companies with deep integration into implant company protocols. Straumann's alliance with botiss is the closest integration, but it remains a partnership, not ownership. Dentsply leads proprietary allograft; Nobel leads synthetic/digital integration; Neodent leads LATAM value-segment access.
+  </div>
+</div>
+
+<!-- ═══════════════════ WINNER SECTION ════════════════════ -->
+<div class="winner-section">
+  <div class="winner-inner">
+    <div class="winner-eyebrow">Most Used Biomaterial in Oral Implantology Globally</div>
+    <h2 class="winner-title">Bovine <em>Xenograft (DBBM)</em> Dominates the Dental Market</h2>
+    <p class="winner-body">
+      With 49.3% of the dental bone graft market in 2023, deproteinized bovine bone mineral (DBBM) is the most prescribed biomaterial in oral implantology, guided bone regeneration and socket preservation worldwide. This position has been sustained consistently from 2023 through 2025 and shows no sign of reversing at short-to-medium term. Bio-Oss® alone (Geistlich) has accumulated over 1,200 indexed clinical publications — an evidence base that no competing product currently matches.
+    </p>
+    <div class="reasons-grid">
+      <div class="reason-item">
+        <div class="reason-icon">🏗️</div>
+        <div class="reason-t">Ideal Pore Architecture</div>
+        <div class="reason-b">The interconnected porosity of DBBM mimics the microstructure of human cancellous bone, enabling optimal vascular ingrowth and cellular colonization for osteoconduction.</div>
+      </div>
+      <div class="reason-item">
+        <div class="reason-icon">📐</div>
+        <div class="reason-t">Controlled Slow Resorption</div>
+        <div class="reason-b">Unlike allografts and synthetics, bovine xenograft maintains defect volume significantly longer. This is clinically decisive in GBR and ridge preservation for predictable implant outcomes.</div>
+      </div>
+      <div class="reason-item">
+        <div class="reason-icon">📚</div>
+        <div class="reason-t">Unmatched Evidence Base</div>
+        <div class="reason-b">Bio-Oss® (Geistlich) has over 1,200 indexed publications. No other biomaterial in oral regeneration carries this depth of documented clinical evidence across all indications.</div>
+      </div>
+      <div class="reason-item">
+        <div class="reason-icon">💰</div>
+        <div class="reason-t">Superior Cost-Effectiveness</div>
+        <div class="reason-b">Lower unit cost than human allograft, with comparable clinical outcomes in GBR and socket preservation. Industrial-scale production guarantees accessible pricing in emerging markets.</div>
+      </div>
+      <div class="reason-item">
+        <div class="reason-icon">🌐</div>
+        <div class="reason-t">Global Distribution</div>
+        <div class="reason-b">Available in 120+ countries via Geistlich, botiss, and regional distributors. In LATAM, where tissue bank access is limited, bovine xenograft is the primary grafting option.</div>
+      </div>
+      <div class="reason-item">
+        <div class="reason-icon">🎓</div>
+        <div class="reason-t">Educational Standard</div>
+        <div class="reason-b">The ITI-established protocol (xenograft + collagen membrane) is taught in virtually all oral surgery and implantology residency programs globally, creating persistent clinical preference.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ SECTION 05 — KEY PLAYERS ══════════ -->
+<div class="section">
+  <div class="section-num">Section 05 · Key Biomaterial Manufacturers</div>
+  <h2 class="section-title">Global Biomaterial Manufacturers 2023–2025</h2>
+  <p class="section-lead">The market is led by a concentrated set of independent biomaterial companies — distinct from implant companies — plus regional players of growing strategic importance.</p>
+
+  <div class="col4" style="margin-bottom:36px;">
+    <div class="player-card" style="border-top:3px solid var(--green);">
+      <div class="player-rank">#1 · XENOGRAFT</div>
+      <div class="player-name">Geistlich Pharma AG</div>
+      <div class="player-origin">🇨🇭 Switzerland · Est. 1851</div>
+      <div class="player-prods">Bio-Oss® (DBBM), Bio-Gide® (membrane), Bio-Oss® Collagen, Vallos® Granules (allograft, 2024). Acquired Bionnovation Biomedical (Brazil, April 2024) for LATAM expansion.</div>
+      <div class="player-spec">Global reference for GBR</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--teal);">
+      <div class="player-rank">#2 · XENO + ALLO</div>
+      <div class="player-name">botiss biomaterials</div>
+      <div class="player-origin">🇩🇪 Germany · Charité Berlin spin-off</div>
+      <div class="player-prods">Cerabone® (xenograft), Maxgraft® (allograft), Collprotect®, Jason® membrane. Deep ITI collaboration (2022). Primary Straumann Group biomaterial partner.</div>
+      <div class="player-spec">Straumann's primary partner</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--amber);">
+      <div class="player-rank">#3 · SYNTHETIC</div>
+      <div class="player-name">NovaBone Products</div>
+      <div class="player-origin">🇺🇸 USA · Bioactive glass specialist</div>
+      <div class="player-prods">NovaBone® (bioactive glass). Partnership with BEGO (Jan 2025) for European distribution. Powers creos™ syntogain for Nobel Biocare / Envista in synthetic segment.</div>
+      <div class="player-spec">Nobel Biocare partner</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--blue);">
+      <div class="player-rank">#4 · ALLOGRAFT</div>
+      <div class="player-name">ZimVie Inc.</div>
+      <div class="player-origin">🇺🇸 USA · Zimmer Biomet spin-off</div>
+      <div class="player-prods">RegenerOss® CC Allograft Particulate, RegenerOss® Bone Graft Plug. Comprehensive allograft portfolio in North American dental market. Strong US clinical heritage.</div>
+      <div class="player-spec">North America allograft leader</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--red);">
+      <div class="player-rank">#5 · PORCINE XENO</div>
+      <div class="player-name">Tecnoss (OsteoBiol®)</div>
+      <div class="player-origin">🇮🇹 Italy · Porcine specialist</div>
+      <div class="player-prods">OsteoBiol® mp3, OsteoBiol® Dual Block, OsteoBiol® Gel 40. Leader in porcine xenograft — especially adopted in markets avoiding bovine. Strong in Italy, Spain, Turkey.</div>
+      <div class="player-spec">Porcine xenograft reference</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--teal-mid);">
+      <div class="player-rank">#6 · NEXT-GEN SYNTH</div>
+      <div class="player-name">Kuros Biosciences</div>
+      <div class="player-origin">🇨🇭 Switzerland · Next-gen grafts</div>
+      <div class="player-prods">MagnetOs® — two FDA 510k clearances (Jan 2024), MAXA Level 1 data vs. autograft. Closest synthetic performance to autograft documented. Major 2024 clinical story.</div>
+      <div class="player-spec">Next-gen synthetic innovator</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--neodent);">
+      <div class="player-rank">#7 · LATAM</div>
+      <div class="player-name">Bionnovation Biomedical</div>
+      <div class="player-origin">🇧🇷 Brazil (acquired Geistlich Apr 2024)</div>
+      <div class="player-prods">Dental biomaterial portfolio for Latin American market. Post-acquisition integration into Geistlich network expands access to Bio-Oss® and Bio-Gide® across LATAM through established distribution.</div>
+      <div class="player-spec">LATAM strategic acquisition</div>
+    </div>
+    <div class="player-card" style="border-top:3px solid var(--blue-mid);">
+      <div class="player-rank">#8 · GLOBAL</div>
+      <div class="player-name">Dentsply Sirona</div>
+      <div class="player-origin">🇺🇸 USA · $4B+ revenue</div>
+      <div class="player-prods">Symbios® Allograft (enhanced Jul 2024), Regenity® membranes (China approval Sep 2024), NovaBone glass options. Broadest distribution globally: 120+ countries, 600k+ dental professionals.</div>
+      <div class="player-spec">Broadest global distribution</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ SECTION 06 — TRENDS ══════════════ -->
+<div class="section tinted">
+  <div class="section-num">Section 06 · Key Market Trends 2023–2025</div>
+  <h2 class="section-title">Strategic Developments and Market Movements</h2>
+  <p class="section-lead">The 2023–2025 period is marked by M&A activity, regulatory milestones and the early emergence of next-generation synthetic materials competing with established xenograft supremacy.</p>
+
+  <div class="col2">
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--green);"></div>
+        <div class="tl-date">2023 · Full Year</div>
+        <div class="tl-title">Xenograft consolidates 49.3% share; socket preservation leads</div>
+        <div class="tl-body">Full-year 2023 data confirms DBBM bovine as the most prescribed material globally. Socket preservation (37.3% of procedures) is the dominant application driven by increasing implant volume. ZimVie launches RegenerOss and Envista introduces creos syntogain in the synthetic segment.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--blue);"></div>
+        <div class="tl-date">Jan 2024</div>
+        <div class="tl-title">Kuros Biosciences — MagnetOs® receives two FDA 510k clearances</div>
+        <div class="tl-body">MagnetOs® (Kuros Biosciences) obtains two 510k clearances in January 2024. MAXA Level 1 clinical data positions it as the synthetic alternative showing closest results to autograft in posterolateral fusion — a signal of next-generation synthetic credibility entering dental adjacent indications.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--teal);"></div>
+        <div class="tl-date">Mar 2024</div>
+        <div class="tl-title">FDA publishes animal study guidance for dental bone graft devices</div>
+        <div class="tl-body">The FDA releases updated guidance on animal study standards for dental bone graft devices (March 2024), raising the bar for clinical substantiation of new products — advantaging established players with extensive existing data (Geistlich, botiss) while increasing costs for new entrants.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--neodent);"></div>
+        <div class="tl-date">Apr 2024</div>
+        <div class="tl-title">Geistlich acquires Bionnovation Biomedical (Brazil)</div>
+        <div class="tl-body">Key strategic move: Geistlich purchases Bionnovation in April 2024 to capture LATAM growth. This effectively extends Bio-Oss® and Bio-Gide® reach into Brazil's rapidly growing implant market through an established local distributor network — consolidating xenograft dominance in the region's fastest-growing segment.</div>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--blue-mid);"></div>
+        <div class="tl-date">Jul 2024</div>
+        <div class="tl-title">Dentsply Sirona enhances Symbios Allograft line</div>
+        <div class="tl-body">Dentsply Sirona enhances its Symbios Allograft line (July 2024) to address increased demand for advanced regenerative solutions. The update improves handling properties and expands clinical indications, reinforcing Dentsply's allograft position in the North American market where allograft co-leads with xenograft.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--teal-mid);"></div>
+        <div class="tl-date">Sep 2024</div>
+        <div class="tl-title">Regenity® membrane receives first China dental approval</div>
+        <div class="tl-body">Regenity® dental membrane (September 2024) receives its first dental-specific approval in China — a milestone for Dentsply Sirona's expansion into the rapidly growing Chinese regenerative market, where domestic synthetic manufacturers have historically dominated.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--amber);"></div>
+        <div class="tl-date">Jan 2025</div>
+        <div class="tl-title">NovaBone–BEGO partnership opens European synthetic channel</div>
+        <div class="tl-body">The NovaBone–BEGO partnership (January 2025) positions bioactive glass synthetics in Europe through BEGO's established implantology distribution network. Combined with creos™ syntogain (Nobel/Envista), this consolidates synthetics as a credible growth segment alongside the still-dominant xenograft market.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--green);"></div>
+        <div class="tl-date">2025 Projected</div>
+        <div class="tl-title">Dental biomaterials market crosses $1 billion threshold</div>
+        <div class="tl-body">Based on documented CAGR of 9.2%, the dental bone graft market is projected to cross $1.06B in 2025. Growth is sustained by aging populations, increased implant placement rates, expanded indications for GBR, and growing adoption in emerging markets — particularly LATAM and Southeast Asia.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout green" style="margin-top:8px;">
+    <strong>2025–2030 Projection:</strong> The dental biomaterials market is projected to reach $2,184M by 2034 (Precedence Research, CAGR 9.4%). Bovine xenograft will maintain market leadership through at least 2027–2028. Next-gen synthetics (bioceramic composites, bioactive glass, 3D-printed scaffolds with growth factors) represent the highest relative growth vector. After 2026, AI-driven bone regeneration planning integration (Nobel, Straumann) will begin impacting the premium segment adoption of biomaterials.
+  </div>
+</div>
+
+<!-- ═══════════════════ FOOTER ════════════════════════════ -->
+<div class="report-footer">
+  <div>
+    <div class="footer-brand">Biomaterials in Implantology · Global Comparative Study 2023–2025</div>
+    <div>
+      <strong style="color:var(--ink2);">Primary sources:</strong> Grand View Research · Polaris Market Research · Precedence Research · SNS Insider · Fortune Business Insights · Persistence Market Research
+      <br>
+      <span class="badge-real">Real</span> = data from published market reports &nbsp;|&nbsp; <span class="badge-est">Est.</span> = projections calculated from documented CAGRs
+      <br>
+      This document combines verified market data with calculated estimates and clinical analysis based on published peer-reviewed literature. Intended as a strategic and educational reference tool.
+    </div>
+  </div>
+  <div style="text-align:right;">
+    <div style="font-family:'Merriweather',serif;font-size:18px;font-weight:700;color:var(--navy);">2023 – 2025</div>
+    <div style="font-family:'Source Code Pro',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gray-md);">Comparative Research</div>
+  </div>
+</div>
+
+</div><!-- /report-wrap -->
+</body>
+</html>
